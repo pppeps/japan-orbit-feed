@@ -1,51 +1,51 @@
 {
   "schema": "japan-orbit-feed-v1",
-  "generated_at": "2026-12-04T15:37:11Z",
+  "generated_at": "2026-12-04T16:31:20Z",
   "publisher": "Japan Orbit / publisher-source monitor",
   "sources": {
     "wsj": {
       "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-      "checked_at": "2026-12-04T15:37:11Z",
+      "checked_at": "2026-12-04T16:31:20Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T15:37:11Z",
+      "last_success_at": "2026-12-04T16:31:20Z",
       "scope": "pagina editoriale corrente",
       "count": 2
     },
     "sq": {
       "url": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
-      "checked_at": "2026-12-04T15:37:11Z",
+      "checked_at": "2026-12-04T16:31:20Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T15:37:11Z",
+      "last_success_at": "2026-12-04T16:31:20Z",
       "scope": "pagina editoriale corrente",
       "count": 1
     },
     "sj": {
       "url": "https://www.saikyojump.com/",
-      "checked_at": "2026-12-04T15:37:11Z",
+      "checked_at": "2026-12-04T16:31:20Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T15:37:11Z",
+      "last_success_at": "2026-12-04T16:31:20Z",
       "scope": "pagina editoriale corrente",
       "count": 1
     },
     "vj": {
       "url": "https://vjump.shueisha.co.jp/newinfo/",
-      "checked_at": "2026-12-04T15:37:11Z",
+      "checked_at": "2026-12-04T16:31:20Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T15:37:11Z",
+      "last_success_at": "2026-12-04T16:31:20Z",
       "scope": "pagina editoriale corrente",
       "count": 1
     },
     "giga": {
       "url": "https://www.shonenjump.com/j/jumpgiga/",
-      "checked_at": "2026-12-04T15:37:11Z",
+      "checked_at": "2026-12-04T16:31:20Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T15:37:11Z",
+      "last_success_at": "2026-12-04T16:31:20Z",
       "scope": "pagina editoriale corrente",
       "count": 1
     },
     "jojo": {
       "url": "https://jojo-portal.com/special/14/",
-      "checked_at": "2026-12-04T15:37:11Z",
+      "checked_at": "2026-12-04T16:31:20Z",
       "result": "known-page-only",
       "last_success_at": null,
       "scope": "edizione nota, non scoperta automatica",
@@ -53,9 +53,9 @@
     },
     "op": {
       "url": "https://one-piece.com/news/81107/index.html",
-      "checked_at": "2026-12-04T15:37:11Z",
+      "checked_at": "2026-12-04T16:31:20Z",
       "result": "verified-known-edition",
-      "last_success_at": "2026-12-04T15:37:11Z",
+      "last_success_at": "2026-12-04T16:31:20Z",
       "scope": "edizione nota, non scoperta automatica",
       "count": 1
     }
@@ -79,7 +79,7 @@
         "ハイキュー!! — HINATA’s FIRST IMPRESSION POSTER"
       ],
       "bonusEvidence": "https://www.shonenjump.com/j/jumpgiga/",
-      "observed_at": "2026-12-04T15:37:11Z"
+      "observed_at": "2026-12-04T16:31:20Z"
     },
     {
       "key": "vj:2027:1",
@@ -97,7 +97,7 @@
         "D.Gray-man"
       ],
       "bonusEvidence": "https://vjump.shueisha.co.jp/newinfo/",
-      "observed_at": "2026-12-04T15:37:11Z"
+      "observed_at": "2026-12-04T16:31:20Z"
     },
     {
       "key": "wsj:2026:53",
@@ -109,7 +109,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T15:37:11Z",
+      "observed_at": "2026-12-04T16:31:20Z",
       "coverCandidate": "https://www.shonenjump.com/j/assets/images/weeklyshonenjump/2026-53/cover_2026_53.jpg",
       "coverCandidateEvidence": "official-issue-page-image; review required"
     },
@@ -123,9 +123,18 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T15:37:11Z",
+      "observed_at": "2026-12-04T16:31:20Z",
       "coverCandidate": "https://www.saikyojump.com/_img/top_shoei2701.webp",
-      "coverCandidateEvidence": "publisher-current-issue-asset; matching banner and cover; review required"
+      "coverCandidateEvidence": "publisher-current-issue-asset; matched source banner and exact cover code",
+      "coverProof": {
+        "kind": "publisher-exact-issue",
+        "method": "saikyo-banner-cover-code-v1",
+        "issueKey": "sj:2027:1",
+        "when": "2026-12-04",
+        "image": "https://www.saikyojump.com/_img/top_shoei2701.webp",
+        "source": "https://www.saikyojump.com/",
+        "checkedAt": "2026-12-04T16:31:22Z"
+      }
     },
     {
       "key": "sq:2027:1",
@@ -149,7 +158,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T15:37:11Z"
+      "observed_at": "2026-12-04T16:31:20Z"
     },
     {
       "key": "op:2026:21",
@@ -161,7 +170,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T15:37:11Z",
+      "observed_at": "2026-12-04T16:31:20Z",
       "edition": "Carta inclusa - edizione abbinata (カード付き同梱版)",
       "bonusHighlights": [
         "Carta ONE PIECE Card Game nell’edizione abbinata (non nella versione normale)"
@@ -178,7 +187,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T15:37:11Z"
+      "observed_at": "2026-12-04T16:31:20Z"
     }
   ],
   "events": [
