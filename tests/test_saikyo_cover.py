@@ -16,9 +16,16 @@ class TestSaikyoCovers(unittest.TestCase):
         self.assertEqual(rows[0]['key'],'sj:2027:1')
         self.assertEqual(rows[0]['when'],'2026-12-04')
         self.assertEqual(rows[0]['coverCandidate'],'https://www.saikyojump.com/_img/top_shoei2701.webp')
+        proof=rows[0]['coverProof']
+        self.assertEqual(proof['kind'],'publisher-exact-issue')
+        self.assertEqual(proof['method'],'saikyo-banner-cover-code-v1')
+        self.assertEqual(proof['issueKey'],'sj:2027:1')
+        self.assertEqual(proof['when'],'2026-12-04')
+        self.assertEqual(proof['image'],rows[0]['coverCandidate'])
+        self.assertEqual(proof['source'],'https://www.saikyojump.com/')
     def test_other_month_cover_does_not_match(self):
         rows=parse_sj(DAY+COVER.replace('top_shoei2701','top_shoei2702'),NOW)
-        self.assertEqual(len(rows),1);self.assertNotIn('coverCandidate',rows[0])
+        self.assertEqual(len(rows),1);self.assertNotIn('coverCandidate',rows[0]);self.assertNotIn('coverProof',rows[0])
     def test_other_month_banner_does_not_match(self):
         rows=parse_sj(DAY.replace('top_day2701','top_day2702')+COVER,NOW)
         self.assertEqual(len(rows),1);self.assertNotIn('coverCandidate',rows[0])
