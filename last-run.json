@@ -1,19 +1,18 @@
 {
-  "run_at": "2026-12-04T14:59:04Z",
+  "run_at": "2026-12-04T14:59:46Z",
   "source_results": {
     "wsj": "verified",
     "sq": "verified",
     "sj": "no-explicit-release",
     "vj": "verified",
     "giga": "verified",
-    "jojo": "error",
-    "op": "error"
+    "jojo": "known-page-only",
+    "op": "verified-known-edition"
   },
-  "added": [],
+  "added": [
+    "op:2026:21"
+  ],
   "changed": [],
   "bonus_updates": [],
-  "failed": [
-    "jojo",
-    "op"
-  ]
+  "failed": []
 }
