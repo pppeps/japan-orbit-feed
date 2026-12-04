@@ -1,32 +1,32 @@
 {
   "schema": "japan-orbit-feed-v1",
-  "generated_at": "2026-12-04T09:30:44Z",
-  "publisher": "Japan Orbit - monitor fonti editoriali pubbliche",
+  "generated_at": "2026-12-04T09:39:45Z",
+  "publisher": "Japan Orbit / Shueisha source monitor",
   "sources": {
     "wsj": {
       "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-      "checked_at": "2026-12-04T09:30:44Z",
+      "checked_at": "2026-12-04T09:39:45Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T09:30:44Z",
+      "last_success_at": "2026-12-04T09:39:45Z",
       "count": 2
     },
     "sq": {
       "url": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
-      "checked_at": "2026-12-04T09:30:44Z",
+      "checked_at": "2026-12-04T09:39:45Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T09:30:44Z",
+      "last_success_at": "2026-12-04T09:39:45Z",
       "count": 1
     },
     "sj": {
       "url": "https://www.saikyojump.com/",
-      "checked_at": "2026-12-04T09:30:44Z",
+      "checked_at": "2026-12-04T09:39:45Z",
       "result": "no-explicit-release",
       "last_success_at": null,
       "count": 0
     },
     "vj": {
       "url": "https://vjump.shueisha.co.jp/nextinfo/",
-      "checked_at": "2026-12-04T09:30:44Z",
+      "checked_at": "2026-12-04T09:39:45Z",
       "result": "no-explicit-release",
       "last_success_at": null,
       "count": 0
@@ -61,7 +61,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T09:30:44Z"
+      "observed_at": "2026-12-04T09:39:45Z"
     },
     {
       "key": "sj:2027:1",
@@ -97,7 +97,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T09:30:44Z"
+      "observed_at": "2026-12-04T09:39:45Z"
     },
     {
       "key": "sq:2027:2",
@@ -109,7 +109,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T09:30:44Z"
+      "observed_at": "2026-12-04T09:39:45Z"
     }
   ]
 }
