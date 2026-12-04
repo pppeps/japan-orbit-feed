@@ -34,7 +34,7 @@ class TestV61Sources(unittest.TestCase):
   with tempfile.TemporaryDirectory() as root:
    p=Path(root); f=p/'fixtures';f.mkdir();(f/'op.html').write_text('ONE PIECE magazine 特集 ヒロインズ 021 カード付き同梱版 紙版 2026年12月11日発売')
    args=['--fixture-dir',str(f),'--now','2026-12-04','--output',str(p/'catalog.json'),'--report',str(p/'report.json')]
-   old={'schema':'japan-orbit-feed-v1','generated_at':'2026-12-01T10:00:00Z','sources':{},'releases':[{'key':'op:2026:21','rule':'op','issue':'Vol. 21','issueJP':'ONE PIECE magazine Vol.21','when':'2026-09-04','source':'https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-102441-4','confirmed':True,'issueConfirmed':True}], 'events':[]}
+   old={'schema':'japan-orbit-feed-v1','generated_at':'2026-12-01T10:00:00Z','sources':{},'releases':[{'key':'op:2026:21','rule':'op','issue':'Vol. 21','issueJP':'ONE PIECE magazine Vol.21','when':'2026-09-04','source':'https://one-piece.com/news/81107/index.html','confirmed':True,'issueConfirmed':True}], 'events':[]}
    (p/'catalog.json').write_text(json.dumps(old))
    self.assertEqual(main(args),0)
    output=json.loads((p/'catalog.json').read_text())
