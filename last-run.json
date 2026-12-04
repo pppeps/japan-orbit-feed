@@ -1,0 +1,15 @@
+{
+  "run_at": "2026-12-04T09:30:44Z",
+  "source_results": {
+    "wsj": "verified",
+    "sq": "verified",
+    "sj": "no-explicit-release",
+    "vj": "no-explicit-release",
+    "giga": "monitor-only",
+    "jojo": "monitor-only",
+    "op": "monitor-only"
+  },
+  "added": [],
+  "changed": [],
+  "failed": []
+}
