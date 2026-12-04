@@ -1,0 +1,58 @@
+name: Japan Orbit - Feed editoriale pubblico
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-feed.yml'
+      - 'scripts/**'
+      - 'tests/**'
+  schedule:
+    - cron: '23 7,19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: japan-orbit-feed-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test raccolta
+        run: python -m unittest discover -s tests -v
+
+      - name: Controlla annunci editoriali
+        id: collect
+        continue-on-error: true
+        run: python scripts/build_catalog.py --output catalog.json --report last-run.json
+
+      - name: Salva i dati editoriali
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json last-run.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: aggiornamento feed editoriale"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Segnala raccolta senza dati verificabili
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo '::error::Le fonti non hanno prodotto dati editoriali espliciti. Il feed precedente resta disponibile.'
+          exit 1
