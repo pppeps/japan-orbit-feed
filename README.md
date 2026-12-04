@@ -12,7 +12,7 @@ Il feed rispetta lo schema `japan-orbit-feed-v1` ed elenca soltanto i fascicoli 
 
 ## Aggiornamenti
 
-Il workflow GitHub Actions `.github/workflows/update-feed.yml` controlla le fonti **ogni 4 ore** (07:23 e 19:23 UTC). GitHub può ritardare le esecuzioni. Il feed viene mantenuto anche quando una singola fonte non risponde e non viene contrassegnato come aggiornato se nessuna fonte restituisce dati verificabili.
+Il workflow GitHub Actions `.github/workflows/update-feed.yml` controlla le fonti **ogni 4 ore** (00:23, 04:23, 08:23, 12:23, 16:23 e 20:23 UTC). GitHub può ritardare le esecuzioni. Il feed viene mantenuto anche quando una singola fonte non risponde e non viene contrassegnato come aggiornato se nessuna fonte restituisce dati verificabili.
 
 - Weekly Shonen Jump: riconoscimento di date esplicite.
 - Jump SQ: riconoscimento di date esplicite.
