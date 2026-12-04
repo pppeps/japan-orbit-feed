@@ -42,6 +42,9 @@ jobs:
       - name: Test raccolta
         run: python -m unittest discover -s tests -v
 
+      - name: Diagnostica temporanea immagini Saikyo
+        run: python scripts/inspect_saikyo_dom.py
+
       - name: Controlla annunci editoriali
         id: collect
         continue-on-error: true
