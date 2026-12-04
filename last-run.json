@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T15:00:03Z",
+  "run_at": "2026-12-04T15:01:07Z",
   "source_results": {
     "wsj": "verified",
     "sq": "verified",
@@ -11,6 +11,8 @@
   },
   "added": [],
   "changed": [],
-  "bonus_updates": [],
+  "bonus_updates": [
+    "op:2026:21"
+  ],
   "failed": []
 }
