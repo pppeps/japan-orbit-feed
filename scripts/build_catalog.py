@@ -282,7 +282,7 @@ def parse_op(page, now):
     except ValueError:return []
     if not -55 <= (published-now).days <= 130:return []
     row=build_record('op',published.year,'21',published,SOURCES['op'])
-    if 'カード付き同梱版' in text and 'ONE PIECE カードゲーム' in text:
+    if 'カード付き同梱版' in text:
         row['edition']='Carta inclusa - edizione abbinata (カード付き同梱版)'
         row['bonusHighlights']=['Carta ONE PIECE Card Game nell’edizione abbinata (non nella versione normale)']
         row['bonusEvidence']=SOURCES['op']
