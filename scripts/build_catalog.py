@@ -211,7 +211,17 @@ def parse_sj(page, now):
                 loc = urlparse(url)
                 if loc.scheme == 'https' and loc.hostname in ('www.saikyojump.com', 'saikyojump.com') and len(url) <= 350:
                     item['coverCandidate'] = url
-                    item['coverCandidateEvidence'] = 'publisher-current-issue-asset; matching banner and cover; review required'
+                    item['coverCandidateEvidence'] = 'publisher-current-issue-asset; matched source banner and exact cover code'
+                    # Strict, machine-readable proof: issue/year, dated release banner and cover
+                    # share the publisher's same issue-month token. The frontend may grant a
+                    # verified badge only after the actual image loads with sufficient pixels.
+                    item['coverProof'] = {
+                        'kind': 'publisher-exact-issue',
+                        'method': 'saikyo-banner-cover-code-v1',
+                        'issueKey': item['key'], 'when': item['when'], 'image': url,
+                        'source': SOURCES['sj'],
+                        'checkedAt': dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z'),
+                    }
         old = found.get(item['key'])
         if not old or (item.get('coverCandidate') and not old.get('coverCandidate')):
             found[item['key']] = item
