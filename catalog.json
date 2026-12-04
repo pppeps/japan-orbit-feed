@@ -1,0 +1,115 @@
+{
+  "schema": "japan-orbit-feed-v1",
+  "generated_at": "2026-12-04T09:30:44Z",
+  "publisher": "Japan Orbit - monitor fonti editoriali pubbliche",
+  "sources": {
+    "wsj": {
+      "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
+      "checked_at": "2026-12-04T09:30:44Z",
+      "result": "verified",
+      "last_success_at": "2026-12-04T09:30:44Z",
+      "count": 2
+    },
+    "sq": {
+      "url": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
+      "checked_at": "2026-12-04T09:30:44Z",
+      "result": "verified",
+      "last_success_at": "2026-12-04T09:30:44Z",
+      "count": 1
+    },
+    "sj": {
+      "url": "https://www.saikyojump.com/",
+      "checked_at": "2026-12-04T09:30:44Z",
+      "result": "no-explicit-release",
+      "last_success_at": null,
+      "count": 0
+    },
+    "vj": {
+      "url": "https://vjump.shueisha.co.jp/nextinfo/",
+      "checked_at": "2026-12-04T09:30:44Z",
+      "result": "no-explicit-release",
+      "last_success_at": null,
+      "count": 0
+    },
+    "giga": {
+      "url": "https://www.shonenjump.com/j/jumpgiga/",
+      "checked_at": null,
+      "result": "monitor-only",
+      "last_success_at": null
+    },
+    "jojo": {
+      "url": "https://www.shonenjump.com/j/",
+      "checked_at": null,
+      "result": "monitor-only",
+      "last_success_at": null
+    },
+    "op": {
+      "url": "https://www.shonenjump.com/j/",
+      "checked_at": null,
+      "result": "monitor-only",
+      "last_success_at": null
+    }
+  },
+  "releases": [
+    {
+      "key": "wsj:2026:53",
+      "rule": "wsj",
+      "issue": "2026 n. 53",
+      "issueJP": "2026年53号",
+      "when": "2026-11-30",
+      "source": "https://www.shonenjump.com/j/weeklyshonenjump/",
+      "confirmed": true,
+      "issueConfirmed": true,
+      "evidence": "publisher-explicit-date",
+      "observed_at": "2026-12-04T09:30:44Z"
+    },
+    {
+      "key": "sj:2027:1",
+      "rule": "sj",
+      "issue": "2027 n. 1",
+      "issueJP": "2027年1月号",
+      "when": "2026-12-04",
+      "source": "https://www.saikyojump.com/",
+      "confirmed": true,
+      "issueConfirmed": true,
+      "evidence": "publisher-explicit-date",
+      "observed_at": "2026-12-03T15:15:00Z"
+    },
+    {
+      "key": "sq:2027:1",
+      "rule": "sq",
+      "issue": "2027 n. 1",
+      "issueJP": "2027年1月号",
+      "when": "2026-12-04",
+      "source": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
+      "confirmed": true,
+      "issueConfirmed": true,
+      "evidence": "publisher-explicit-date",
+      "observed_at": "2026-12-03T15:15:00Z"
+    },
+    {
+      "key": "wsj:2027:1",
+      "rule": "wsj",
+      "issue": "2027 n. 1",
+      "issueJP": "2027年1号",
+      "when": "2026-12-07",
+      "source": "https://www.shonenjump.com/j/weeklyshonenjump/",
+      "confirmed": true,
+      "issueConfirmed": true,
+      "evidence": "publisher-explicit-date",
+      "observed_at": "2026-12-04T09:30:44Z"
+    },
+    {
+      "key": "sq:2027:2",
+      "rule": "sq",
+      "issue": "2027 n. 2",
+      "issueJP": "2027年2月号",
+      "when": "2027-01-04",
+      "source": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
+      "confirmed": true,
+      "issueConfirmed": true,
+      "evidence": "publisher-explicit-date",
+      "observed_at": "2026-12-04T09:30:44Z"
+    }
+  ]
+}
