@@ -30,15 +30,15 @@ SOURCES = {
     'vj': 'https://vjump.shueisha.co.jp/newinfo/',
     'giga': 'https://www.shonenjump.com/j/jumpgiga/',
     # These are known item pages, not discovery feeds for ALL future editions.
-    'jojo': 'https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-102438-4',
-    'op': 'https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-102441-4',
+    'jojo': 'https://jojo-portal.com/special/14/',
+    'op': 'https://one-piece.com/news/81107/index.html',
 }
 EXTRA_SOURCES = {'vj': ('https://vjump.shueisha.co.jp/nextinfo/',)}
 LIMITED_SOURCES = frozenset({'jojo', 'op'})
 SEASONS = {'SPRING': 1, 'SUMMER': 2, 'AUTUMN': 3, 'WINTER': 4}
 SOURCE_DOMAINS = {'www.shonenjump.com', 'shonenjump.com', 'www.saikyojump.com',
                   'saikyojump.com', 'vjump.shueisha.co.jp', 'jumpsq.shueisha.co.jp',
-                  'www.shueisha.co.jp'}
+                  'www.shueisha.co.jp', 'jojo-portal.com', 'one-piece.com'}
 
 class VisibleText(HTMLParser):
     def __init__(self):
@@ -274,7 +274,9 @@ def parse_op(page, now):
     text=plain_text(page)
     if not re.search(r'ONE\s*PIECE\s*magazine[^\d]{0,70}0?21\b',text,re.I):
         return []
-    m=re.search(r'(20\d{2})年(\d{1,2})月(\d{1,2})日発売',text)
+    # Prefer the explicitly changed date over the old postponed date.
+    m=re.search(r'変更後の発売日[：:\s]*(20\d{2})年(\d{1,2})月(\d{1,2})日',text)
+    if not m:m=re.search(r'(20\d{2})年(\d{1,2})月(\d{1,2})日発売',text)
     if not m:return []
     try: published=dt.date(*map(int,m.groups()))
     except ValueError:return []
@@ -292,6 +294,7 @@ def parse_jojo(page, now):
     m=re.search(r'JOJO\s*magazine\s*(20\d{2})\s*(SPRING|SUMMER|AUTUMN|WINTER)',text,re.I)
     if not m:return []
     date_match=re.search(r'(20\d{2})年(\d{1,2})月(\d{1,2})日発売',text)
+    if not date_match:date_match=re.search(r'(20\d{2})[./](\d{1,2})[./](\d{1,2})\s*\[',text)
     if not date_match:return []
     try: published=dt.date(*map(int,date_match.groups()))
     except ValueError:return []
