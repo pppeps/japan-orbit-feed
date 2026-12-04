@@ -1,15 +1,22 @@
 {
-  "run_at": "2026-12-04T14:15:33Z",
+  "run_at": "2026-12-04T14:57:35Z",
   "source_results": {
     "wsj": "verified",
     "sq": "verified",
     "sj": "no-explicit-release",
-    "vj": "no-explicit-release",
-    "giga": "monitor-only",
-    "jojo": "monitor-only",
-    "op": "monitor-only"
+    "vj": "verified",
+    "giga": "verified",
+    "jojo": "error",
+    "op": "error"
   },
-  "added": [],
+  "added": [
+    "vj:2027:1",
+    "giga:2026:3"
+  ],
   "changed": [],
-  "failed": []
+  "bonus_updates": [],
+  "failed": [
+    "jojo",
+    "op"
+  ]
 }

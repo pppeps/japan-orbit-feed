@@ -1,56 +1,104 @@
 {
   "schema": "japan-orbit-feed-v1",
-  "generated_at": "2026-12-04T14:15:33Z",
-  "publisher": "Japan Orbit / Shueisha source monitor",
+  "generated_at": "2026-12-04T14:57:35Z",
+  "publisher": "Japan Orbit / publisher-source monitor",
   "sources": {
     "wsj": {
       "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-      "checked_at": "2026-12-04T14:15:33Z",
+      "checked_at": "2026-12-04T14:57:35Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T14:15:33Z",
+      "last_success_at": "2026-12-04T14:57:35Z",
+      "scope": "pagina editoriale corrente",
       "count": 2
     },
     "sq": {
       "url": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
-      "checked_at": "2026-12-04T14:15:33Z",
+      "checked_at": "2026-12-04T14:57:35Z",
       "result": "verified",
-      "last_success_at": "2026-12-04T14:15:33Z",
+      "last_success_at": "2026-12-04T14:57:35Z",
+      "scope": "pagina editoriale corrente",
       "count": 1
     },
     "sj": {
       "url": "https://www.saikyojump.com/",
-      "checked_at": "2026-12-04T14:15:33Z",
+      "checked_at": "2026-12-04T14:57:35Z",
       "result": "no-explicit-release",
       "last_success_at": null,
+      "scope": "pagina editoriale corrente",
       "count": 0
     },
     "vj": {
-      "url": "https://vjump.shueisha.co.jp/nextinfo/",
-      "checked_at": "2026-12-04T14:15:33Z",
-      "result": "no-explicit-release",
-      "last_success_at": null,
-      "count": 0
+      "url": "https://vjump.shueisha.co.jp/newinfo/",
+      "checked_at": "2026-12-04T14:57:35Z",
+      "result": "verified",
+      "last_success_at": "2026-12-04T14:57:35Z",
+      "scope": "pagina editoriale corrente",
+      "count": 1
     },
     "giga": {
       "url": "https://www.shonenjump.com/j/jumpgiga/",
-      "checked_at": null,
-      "result": "monitor-only",
-      "last_success_at": null
+      "checked_at": "2026-12-04T14:57:35Z",
+      "result": "verified",
+      "last_success_at": "2026-12-04T14:57:35Z",
+      "scope": "pagina editoriale corrente",
+      "count": 1
     },
     "jojo": {
-      "url": "https://www.shonenjump.com/j/",
-      "checked_at": null,
-      "result": "monitor-only",
-      "last_success_at": null
+      "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-102438-4",
+      "checked_at": "2026-12-04T14:57:35Z",
+      "result": "error",
+      "last_success_at": null,
+      "scope": "edizione nota, non scoperta automatica",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     },
     "op": {
-      "url": "https://www.shonenjump.com/j/",
-      "checked_at": null,
-      "result": "monitor-only",
-      "last_success_at": null
+      "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-102441-4",
+      "checked_at": "2026-12-04T14:57:35Z",
+      "result": "error",
+      "last_success_at": null,
+      "scope": "edizione nota, non scoperta automatica",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     }
   },
   "releases": [
+    {
+      "key": "giga:2026:3",
+      "rule": "giga",
+      "issue": "2026 AUTUMN",
+      "issueJP": "ジャンプGIGA 2026 AUTUMN",
+      "when": "2026-10-30",
+      "source": "https://www.shonenjump.com/j/jumpgiga/",
+      "confirmed": true,
+      "issueConfirmed": true,
+      "evidence": "publisher-explicit-date",
+      "bonusHighlights": [
+        "ハイキュー!! — 日向・孤爪・及川・木兎 特製缶バッジ(全4種)",
+        "魔男のイチ — イチ&ウロロイチ メタリックポストカード2枚セット",
+        "魔男のイチ — イチ&ウロロイチ ポスター",
+        "ハイキュー!! — 2027年カレンダーボード",
+        "ハイキュー!! — HINATA’s FIRST IMPRESSION POSTER"
+      ],
+      "bonusEvidence": "https://www.shonenjump.com/j/jumpgiga/",
+      "observed_at": "2026-12-04T14:57:35Z"
+    },
+    {
+      "key": "vj:2027:1",
+      "rule": "vj",
+      "issue": "2027 n. 1",
+      "issueJP": "2027年1月号",
+      "when": "2026-11-20",
+      "source": "https://vjump.shueisha.co.jp/newinfo/",
+      "confirmed": true,
+      "issueConfirmed": true,
+      "evidence": "publisher-explicit-date",
+      "bonusHighlights": [
+        "孫悟飯:SH",
+        "B・L・A・C・Kパルフェ",
+        "D.Gray-man"
+      ],
+      "bonusEvidence": "https://vjump.shueisha.co.jp/newinfo/",
+      "observed_at": "2026-12-04T14:57:35Z"
+    },
     {
       "key": "wsj:2026:53",
       "rule": "wsj",
@@ -61,7 +109,9 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T14:15:33Z"
+      "observed_at": "2026-12-04T14:57:35Z",
+      "coverCandidate": "https://www.shonenjump.com/j/assets/images/weeklyshonenjump/2026-53/cover_2026_53.jpg",
+      "coverCandidateEvidence": "official-issue-page-image; review required"
     },
     {
       "key": "sj:2027:1",
@@ -97,7 +147,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T14:15:33Z"
+      "observed_at": "2026-12-04T14:57:35Z"
     },
     {
       "key": "sq:2027:2",
@@ -109,7 +159,42 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-04T14:15:33Z"
+      "observed_at": "2026-12-04T14:57:35Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "f94d3dae7e0e2051",
+      "key": "wsj:2026:53",
+      "rule": "wsj",
+      "type": "cover-candidate",
+      "at": "2026-12-04T14:57:35Z",
+      "issue": "2026 n. 53",
+      "when": "2026-11-30",
+      "source": "https://www.shonenjump.com/j/weeklyshonenjump/",
+      "summary": "Nuova candidata copertina per 2026 n. 53 · verifica richiesta"
+    },
+    {
+      "id": "b834bd17e5461cac",
+      "key": "giga:2026:3",
+      "rule": "giga",
+      "type": "new",
+      "at": "2026-12-04T14:57:35Z",
+      "issue": "2026 AUTUMN",
+      "when": "2026-10-30",
+      "source": "https://www.shonenjump.com/j/jumpgiga/",
+      "summary": "Numero storico riconosciuto: 2026 AUTUMN · 2026-10-30"
+    },
+    {
+      "id": "439e888a4f121804",
+      "key": "vj:2027:1",
+      "rule": "vj",
+      "type": "new",
+      "at": "2026-12-04T14:57:35Z",
+      "issue": "2027 n. 1",
+      "when": "2026-11-20",
+      "source": "https://vjump.shueisha.co.jp/newinfo/",
+      "summary": "Numero storico riconosciuto: 2027 n. 1 · 2026-11-20"
     }
   ]
 }
