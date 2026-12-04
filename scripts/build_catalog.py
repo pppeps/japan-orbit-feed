@@ -168,18 +168,55 @@ def parse_sq(page, now):
             found.append(build_record('sq', issue_year, str(issue_month), publication, SOURCES['sq']))
     return dedup(found)
 
+class SaikyoImageTags(HTMLParser):
+    """Keep the image ALTs: they contain issue dates omitted by visible-text extraction."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.images = []
+    def handle_starttag(self, tag, attrs):
+        if tag == 'img':
+            info = dict(attrs)
+            self.images.append({'alt': unicodedata.normalize('NFKC', info.get('alt', '') or ''),
+                                'src': (info.get('src') or info.get('data-src') or '').strip()})
+
+
 def parse_sj(page, now):
     text = plain_text(page)
-    # Most reliable banner: 最強ジャンプ1月号は12/4（金）発売！
+    images = SaikyoImageTags()
+    images.feed(page)
+    # The current issue banner is an <img alt>, not visible HTML text.
+    # Require exact matching publisher YYYY/MM tokens in banner AND cover,
+    # never use a next-issue preview or another month's artwork.
     rx = r'最強ジャンプ\s*(\d{1,2})月号は\s*(\d{1,2})\s*/\s*(\d{1,2})'
-    found = []
-    for m in re.finditer(rx, text):
+    found = {}
+    mentions = [(m, None) for m in re.finditer(rx, text)]
+    mentions += [(m, im) for im in images.images for m in re.finditer(rx, im['alt'])]
+    for m, banner in mentions:
         issue_month, month, day = map(int, m.groups())
         publication = date_for(month, day, now)
-        if publication and issue_month == (publication.month % 12) + 1:
-            issue_year = publication.year + (1 if issue_month < publication.month else 0)
-            found.append(build_record('sj', issue_year, str(issue_month), publication, SOURCES['sj']))
-    return dedup(found)
+        if not publication or not 1 <= issue_month <= 12 or issue_month != (publication.month % 12) + 1:
+            continue
+        issue_year = publication.year + (1 if issue_month < publication.month else 0)
+        item = build_record('sj', issue_year, str(issue_month), publication, SOURCES['sj'])
+        token = f'{issue_year % 100:02d}{issue_month:02d}'
+        aligned = [im for im in images.images
+                   if re.search(r'(?:^|/)top_day' + token + r'\.(?:png|webp|jpe?g)$', im['src'], re.I)
+                   and re.search(rx, im['alt'])]
+        if aligned and any(tuple(map(int, x.groups())) == (issue_month, month, day)
+                           for im in aligned for x in re.finditer(rx, im['alt'])):
+            covers = [im for im in images.images if im['alt'].replace(' ', '') == '最強ジャンプ表紙'
+                      and re.search(r'(?:^|/)top_shoei' + token + r'\.(?:png|webp|jpe?g)$', im['src'], re.I)]
+            if covers:
+                url = urljoin(SOURCES['sj'], covers[0]['src'])
+                loc = urlparse(url)
+                if loc.scheme == 'https' and loc.hostname in ('www.saikyojump.com', 'saikyojump.com') and len(url) <= 350:
+                    item['coverCandidate'] = url
+                    item['coverCandidateEvidence'] = 'publisher-current-issue-asset; matching banner and cover; review required'
+        old = found.get(item['key'])
+        if not old or (item.get('coverCandidate') and not old.get('coverCandidate')):
+            found[item['key']] = item
+    return list(found.values())
+
 
 def _vjump_number(issue_month: int, published: dt.date, source: str) -> dict:
     if not 1 <= issue_month <= 12:
@@ -375,7 +412,7 @@ def main(argv=None):
             batch=PARSERS[rule](page,now)
             # Record official-image candidates only for the *current* issue.
             # Never change image selection or cover-verification status in the client.
-            if rule in ('wsj','sj','giga') and batch:
+            if rule in ('wsj','giga') and batch:
                 current=[r for r in batch if r['when']<=now.isoformat()]
                 cover=candidate_cover(page,link)
                 if current and cover:
