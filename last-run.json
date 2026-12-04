@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T14:57:35Z",
+  "run_at": "2026-12-04T14:59:04Z",
   "source_results": {
     "wsj": "verified",
     "sq": "verified",
@@ -9,10 +9,7 @@
     "jojo": "error",
     "op": "error"
   },
-  "added": [
-    "vj:2027:1",
-    "giga:2026:3"
-  ],
+  "added": [],
   "changed": [],
   "bonus_updates": [],
   "failed": [
