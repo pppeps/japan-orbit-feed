@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-13T17:27:03Z",
+  "run_at": "2026-12-13T21:19:30Z",
   "source_results": {
     "wsj": "verified",
     "sq": "verified",
@@ -9,9 +9,7 @@
     "jojo": "known-page-only",
     "op": "verified-known-edition"
   },
-  "added": [
-    "wsj:2027:3-4"
-  ],
+  "added": [],
   "changed": [],
   "bonus_updates": [],
   "failed": []
