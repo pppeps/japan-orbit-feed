@@ -1,51 +1,51 @@
 {
   "schema": "japan-orbit-feed-v1",
-  "generated_at": "2026-12-20T13:06:30Z",
+  "generated_at": "2026-12-20T17:15:14Z",
   "publisher": "Japan Orbit / publisher-source monitor",
   "sources": {
     "wsj": {
       "url": "https://www.shonenjump.com/j/weeklyshonenjump/",
-      "checked_at": "2026-12-20T13:06:30Z",
+      "checked_at": "2026-12-20T17:15:14Z",
       "result": "verified",
-      "last_success_at": "2026-12-20T13:06:30Z",
+      "last_success_at": "2026-12-20T17:15:14Z",
       "scope": "pagina editoriale corrente",
-      "count": 2
+      "count": 1
     },
     "sq": {
       "url": "https://jumpsq.shueisha.co.jp/sq/yokoku.html",
-      "checked_at": "2026-12-20T13:06:30Z",
+      "checked_at": "2026-12-20T17:15:14Z",
       "result": "verified",
-      "last_success_at": "2026-12-20T13:06:30Z",
+      "last_success_at": "2026-12-20T17:15:14Z",
       "scope": "pagina editoriale corrente",
       "count": 1
     },
     "sj": {
       "url": "https://www.saikyojump.com/",
-      "checked_at": "2026-12-20T13:06:30Z",
+      "checked_at": "2026-12-20T17:15:14Z",
       "result": "verified",
-      "last_success_at": "2026-12-20T13:06:30Z",
+      "last_success_at": "2026-12-20T17:15:14Z",
       "scope": "pagina editoriale corrente",
       "count": 1
     },
     "vj": {
       "url": "https://vjump.shueisha.co.jp/newinfo/",
-      "checked_at": "2026-12-20T13:06:30Z",
+      "checked_at": "2026-12-20T17:15:14Z",
       "result": "verified",
-      "last_success_at": "2026-12-20T13:06:30Z",
+      "last_success_at": "2026-12-20T17:15:14Z",
       "scope": "pagina editoriale corrente",
       "count": 1
     },
     "giga": {
       "url": "https://www.shonenjump.com/j/jumpgiga/",
-      "checked_at": "2026-12-20T13:06:30Z",
+      "checked_at": "2026-12-20T17:15:14Z",
       "result": "verified",
-      "last_success_at": "2026-12-20T13:06:30Z",
+      "last_success_at": "2026-12-20T17:15:14Z",
       "scope": "pagina editoriale corrente",
       "count": 1
     },
     "jojo": {
       "url": "https://jojo-portal.com/special/14/",
-      "checked_at": "2026-12-20T13:06:30Z",
+      "checked_at": "2026-12-20T17:15:14Z",
       "result": "known-page-only",
       "last_success_at": null,
       "scope": "edizione nota, non scoperta automatica",
@@ -53,9 +53,9 @@
     },
     "op": {
       "url": "https://one-piece.com/news/81107/index.html",
-      "checked_at": "2026-12-20T13:06:30Z",
+      "checked_at": "2026-12-20T17:15:14Z",
       "result": "verified-known-edition",
-      "last_success_at": "2026-12-20T13:06:30Z",
+      "last_success_at": "2026-12-20T17:15:14Z",
       "scope": "edizione nota, non scoperta automatica",
       "count": 1
     }
@@ -79,7 +79,7 @@
         "ハイキュー!! — HINATA’s FIRST IMPRESSION POSTER"
       ],
       "bonusEvidence": "https://www.shonenjump.com/j/jumpgiga/",
-      "observed_at": "2026-12-20T13:06:30Z"
+      "observed_at": "2026-12-20T17:15:14Z"
     },
     {
       "key": "vj:2027:1",
@@ -123,7 +123,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-20T13:06:30Z",
+      "observed_at": "2026-12-20T17:15:14Z",
       "coverCandidate": "https://www.saikyojump.com/_img/top_shoei2701.webp",
       "coverCandidateEvidence": "publisher-current-issue-asset; matched source banner and exact cover code",
       "coverProof": {
@@ -133,7 +133,7 @@
         "when": "2026-12-04",
         "image": "https://www.saikyojump.com/_img/top_shoei2701.webp",
         "source": "https://www.saikyojump.com/",
-        "checkedAt": "2026-12-20T13:06:32Z"
+        "checkedAt": "2026-12-20T17:15:16Z"
       }
     },
     {
@@ -172,7 +172,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-20T13:06:30Z",
+      "observed_at": "2026-12-20T17:15:14Z",
       "edition": "Carta inclusa - edizione abbinata (カード付き同梱版)",
       "bonusHighlights": [
         "Carta ONE PIECE Card Game nell’edizione abbinata (non nella versione normale)"
@@ -194,6 +194,25 @@
       "coverCandidateEvidence": "official-issue-page-image; review required"
     },
     {
+      "key": "vj:2027:2",
+      "rule": "vj",
+      "issue": "2027 n. 2",
+      "issueJP": "2027年2月号",
+      "when": "2026-12-21",
+      "source": "https://vjump.shueisha.co.jp/newinfo/",
+      "confirmed": true,
+      "issueConfirmed": true,
+      "evidence": "publisher-explicit-date",
+      "bonusHighlights": [
+        "神を呼ぶ三銃士",
+        "孫悟空/ベジータ",
+        "ウマ娘 プリティーダービー",
+        "一条莉々華"
+      ],
+      "bonusEvidence": "https://vjump.shueisha.co.jp/newinfo/",
+      "observed_at": "2026-12-20T17:15:14Z"
+    },
+    {
       "key": "wsj:2027:3-4",
       "rule": "wsj",
       "issue": "2027 n. 3-4",
@@ -203,7 +222,7 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-20T13:06:30Z"
+      "observed_at": "2026-12-20T17:15:14Z"
     },
     {
       "key": "sq:2027:2",
@@ -215,10 +234,21 @@
       "confirmed": true,
       "issueConfirmed": true,
       "evidence": "publisher-explicit-date",
-      "observed_at": "2026-12-20T13:06:30Z"
+      "observed_at": "2026-12-20T17:15:14Z"
     }
   ],
   "events": [
+    {
+      "id": "97be2c211c8e8daa",
+      "key": "vj:2027:2",
+      "rule": "vj",
+      "type": "new",
+      "at": "2026-12-20T17:15:14Z",
+      "issue": "2027 n. 2",
+      "when": "2026-12-21",
+      "source": "https://vjump.shueisha.co.jp/newinfo/",
+      "summary": "Nuova uscita annunciata: 2027 n. 2 · 2026-12-21"
+    },
     {
       "id": "8898fe940ea7f2aa",
       "key": "wsj:2027:2",
