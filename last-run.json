@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-24T20:55:36Z",
+  "run_at": "2026-12-25T01:24:19Z",
   "source_results": {
     "wsj": "verified",
     "sq": "verified",
     "sj": "verified",
     "vj": "verified",
-    "giga": "verified",
+    "giga": "no-explicit-release",
     "jojo": "known-page-only",
     "op": "verified-known-edition"
   },
